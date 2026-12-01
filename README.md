@@ -22,8 +22,10 @@ Independent authors and small publishing teams usually format books by hand in W
 
 ## Usage
 
+```bash
 pip install python-docx
-python trim_setup.py manuscript.docx --trim 6x9
+python trim_setup.py manuscript.docx --trim 6x9 --pages 250
+```
 
 ## Contributing
 
